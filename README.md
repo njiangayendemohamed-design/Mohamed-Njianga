@@ -122,25 +122,44 @@ Ces 19 projets constituent le parcours pratique de ma formation en Data Engineer
 
 | N° | Projet | État d'avancement |
 |---|---|---|
+### 1. Fondamentaux et bases de données
+
+| N° | Projet | État |
+|---|---|---|
 | 01 | Python – Système de gestion d'une bibliothèque personnelle | Publié |
 | 02 | SQL – L'aventure SQL | En cours |
 | 03 | Collecte de données via API et stockage SQL | À réaliser |
 | 04 | Web Scraping et stockage de données | À réaliser |
+
+### 2. Pipelines et intégration de données
+
+| N° | Projet | État |
+|---|---|---|
 | 05 | Pipeline ETL pour l'analyse des ventes | À réaliser |
 | 06 | Pipeline ETL pour les données financières | À réaliser |
+| 11 | Pipeline de données Reddit | À réaliser |
+| 12 | Surveillance IoT en temps réel | À réaliser |
+| 14 | Entrepôt de données pour le commerce électronique | À réaliser |
+| 15 | Entrepôt de données météorologiques | À réaliser |
+
+### 3. Analyse des données et tableaux de bord
+
+| N° | Projet | État |
+|---|---|---|
 | 07 | Analyse des performances au cricket | À réaliser |
 | 08 | Tableau de bord d'analyse des données Uber | À réaliser |
 | 09 | Analyse des recommandations de produits Amazon | À réaliser |
 | 10 | Analyse des tweets en temps réel | À réaliser |
-| 11 | Pipeline de données Reddit | À réaliser |
-| 12 | Surveillance IoT en temps réel | À réaliser |
 | 13 | Tableau de bord des prix des cryptomonnaies | À réaliser |
-| 14 | Entrepôt de données pour le commerce électronique | À réaliser |
-| 15 | Entrepôt de données météorologiques | À réaliser |
-| 16 | Contrôle de la qualité des données d'inventaire | À réaliser |
-| 17 | Contrôle de la qualité des données de santé | À réaliser |
 | 18 | Analyse des tendances musicales Spotify | À réaliser |
 | 19 | Prévisions météorologiques | À réaliser |
+
+### 4. Qualité et fiabilité des données
+
+| N° | Projet | État |
+|---|---|---|
+| 16 | Contrôle de la qualité des données d'inventaire | À réaliser |
+| 17 | Contrôle de la qualité des données de santé | À réaliser |
 
 ### Projet 01 – Système de gestion d'une bibliothèque personnelle
 
