@@ -1,3 +1,4 @@
+![Mohamed Njianga Yende](img/p_DSC0348.jpg)
 # Mohamed NJIANGA YENDE
 ### Docteur en physique | Data Engineering | Intelligence Artificielle | Chercheur en électromagnétisme appliqué
 
