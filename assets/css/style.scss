@@ -1,0 +1,68 @@
+
+---
+---
+
+@import "{{ site.theme }}";
+
+/* ===== IDENTITÉ VISUELLE : BLEU NUIT ===== */
+
+:root {
+  --background: #0b1120;
+  --surface: #111c30;
+  --text: #dce6f5;
+  --heading: #ffffff;
+  --accent: #38bdf8;
+  --border: #263750;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.wrapper {
+  background-color: var(--background);
+}
+
+section {
+  background-color: var(--background);
+}
+
+h1, h2, h3, h4 {
+  color: var(--heading);
+}
+
+a {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+a:hover {
+  color: #7dd3fc;
+}
+
+hr {
+  border-color: var(--border);
+}
+
+blockquote {
+  border-left: 3px solid var(--accent);
+  color: #a9bad1;
+}
+
+code, pre {
+  background-color: var(--surface);
+  color: #bae6fd;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+img {
+  border-radius: 10px;
+}
+
+footer {
+  color: #94a3b8;
+}
