@@ -242,3 +242,5 @@ Je suis ouvert aux collaborations scientifiques, aux opportunités de recherche 
 ---
 
 *« Combiner les connaissances scientifiques, les principes de l'ingénierie et l'intelligence des données pour concevoir les technologies de demain. »*
+
+[🇬🇧 Read the English version](README_EN.md)
