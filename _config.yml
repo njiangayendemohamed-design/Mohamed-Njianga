@@ -11,3 +11,5 @@ theme: jekyll-theme-minimal
 
 lang: fr
 
+github:
+  is_project_page: true
