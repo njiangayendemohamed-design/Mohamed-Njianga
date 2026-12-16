@@ -114,6 +114,21 @@ Mon apprentissage porte notamment sur :
 
 *Cette boîte à outils évolue au fur et à mesure de ma formation et de la réalisation de mes projets.*
 
+### Compétences techniques en développement
+
+| Domaine | Compétences |
+|---|---|
+| Programmation | Python |
+| Bases de données | SQL, SQLite |
+| Manipulation des données | Pandas |
+| Data Engineering | Fondamentaux ETL, collecte et transformation des données |
+| Développement | Programmation orientée objet, tests automatisés |
+| Outils | VS Code, Spyder, Git, GitHub |
+| Calcul scientifique | MATLAB |
+| Électromagnétisme | CST Microwave Studio, Ansys HFSS, Keysight ADS |
+
+*Ces compétences sont en cours de consolidation à travers mes projets pratiques et mes travaux de recherche.*
+
 ---
 
 ## 🚀 Portfolio Data Engineering – 19 projets
