@@ -1,191 +1,244 @@
- 
-# 👋 Hi, I'm Mohamed Njianga Yende
+# Mohamed NJIANGA YENDE
+### Docteur en physique | Data Engineering | Intelligence Artificielle | Chercheur en électromagnétisme appliqué
 
-### PhD in Physics | Aspiring Data Engineer | AI & Machine Learning Enthusiast | RF Researcher
+**À la croisée de la physique, de l'ingénierie des données et de l'intelligence artificielle pour concevoir des solutions technologiques innovantes.**
 
-**Bridging Science, Data Engineering and Artificial Intelligence to Build Intelligent Solutions.**
-
-🇨🇲 Yaoundé, Cameroon | 🌍 Open to International Collaborations
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/njiangayendemohamed-design)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:njiangayendemohamed@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mon%20profil-black?logo=github)](https://github.com/njiangayendemohamed-design)
 
 ---
-
-# 🇬🇧 ENGLISH VERSION
-
-## 🚀 About Me
-
-I am a PhD holder in Physics, specialized in Energy and Electrical & Electronic Systems, with research expertise in Applied Electromagnetics, RF Engineering, Antenna Systems and Metamaterials.
-
-I am currently expanding my technical expertise in **Data Engineering, Python, SQL, Artificial Intelligence and Machine Learning**, with a strong interest in building scalable data solutions and intelligent applications.
-
-My multidisciplinary background allows me to approach technological challenges from both scientific and engineering perspectives.
-
-### What I focus on
-
-- 📊 **Data Engineering:** Python, SQL, data processing, ETL pipelines and database management.
-- 🤖 **Artificial Intelligence:** Machine Learning, predictive modeling and intelligent optimization.
-- 📡 **Applied Electromagnetics:** RF antennas, metamaterials, FSS and electromagnetic simulation.
-- ⚡ **Energy & Telecommunications:** Smart grids, RF energy harvesting and wireless communication.
-- 🚀 **Entrepreneurship:** SaaS platforms, data automation and AI-powered business solutions.
-
-## 🛠️ Technologies & Tools
-
-**Programming & Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Scientific Computing & Research**
-
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![CST](https://img.shields.io/badge/CST-Electromagnetic%20Simulation-blue?style=flat-square)
-![HFSS](https://img.shields.io/badge/ANSYS-HFSS-orange?style=flat-square)
-
-**Development & Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-**Currently learning:** Advanced Python, SQL, Data Engineering, ETL, PostgreSQL, Machine Learning, Docker and Cloud Technologies.
-
-## 📂 Featured Projects
-
-My portfolio is progressively growing around three major areas.
-
-### 1. Data Engineering & Analytics
-
-| Project | Description | Status |
-|---|---|---|
-| [Smart Grid Data Platform](https://github.com/njiangayendemohamed-design/smart-grid-data-platform) | Electricity consumption data analysis and energy intelligence. | Planned |
-| [Automated ETL Pipeline](https://github.com/njiangayendemohamed-design/automated-etl-pipeline) | Data extraction, transformation and loading into structured databases. | Planned |
-| [Telecom Data Analytics](https://github.com/njiangayendemohamed-design/telecom-data-analytics) | Telecommunications data exploration and network performance analytics. | Planned |
-
-### 2. Artificial Intelligence & Machine Learning
-
-| Project | Description | Status |
-|---|---|---|
-| [Antenna Performance Predictor](https://github.com/njiangayendemohamed-design/antenna-performance-predictor) | Machine Learning for antenna performance prediction, including gain, bandwidth and S11. | Planned |
-| [MIMO Antenna Optimizer](https://github.com/njiangayendemohamed-design/mimo-antenna-optimizer) | Intelligent optimization of MIMO antenna systems using AI and metaheuristic algorithms. | Planned |
-| [Predictive Maintenance](https://github.com/njiangayendemohamed-design/predictive-maintenance) | Predictive analytics for electrical and industrial equipment. | Planned |
-
-### 3. SaaS & Technology Entrepreneurship
-
-**🚀 MetricFlow — Intelligent Data Analytics Platform**
-
-A SaaS initiative designed to help businesses automate data workflows, improve data quality and transform raw data into actionable business intelligence.
-
-Key objectives:
-- Data integration and automation.
-- Business intelligence and analytics.
-- Data quality and observability.
-- Accessible analytics for African SMEs.
-
-**🌍 NEXADATA AI — Data Engineering & AI Solutions**
-
-An entrepreneurial technology initiative focused on modern data infrastructure, cloud-agnostic architectures, AI solutions and business automation.
-
-*Both initiatives are under development.*
-
-## 🔬 Research & Scientific Publications
-
-My doctoral research focused on the design and optimization of ultra-wideband, circularly polarized, high-gain implantable microstrip antennas for medical applications.
-
-**Selected publications:**
-
-1. *Implanted Rhombus Ring Partial Inset-Fed Circularly Polarized Microstrip Monopole Antenna for WBAN Applications.* International Journal of RF and Microwave Computer-Aided Engineering, 2024.
-
-2. *Dual-band dual-truncated R-slot loaded monopole patch antenna using a single-layer bandstop FSS reflector for gain enhancement.* Engineering Research Express, 2024.
-
-3. *Triple-Band Circular Ring Monopole Antenna for RF Power Harvesting Applications.* Advanced Electromagnetics, 2025.
-
-**Research interests:**
-- Implantable antennas and WBAN.
-- Frequency Selective Surfaces (FSS).
-- Metamaterials and electromagnetic structures.
-- RF energy harvesting.
-- Reconfigurable antennas.
-- Machine Learning for electromagnetic optimization.
-
-## 🎯 Current Learning Journey
-
-I am actively working towards becoming a skilled **Data Engineer and AI Engineer**.
-
-My learning roadmap includes:
-
-- Python programming and advanced data manipulation.
-- SQL and relational databases.
-- Data pipelines and ETL architecture.
-- Data warehousing and database optimization.
-- Apache Airflow and Apache Spark.
-- Docker and Cloud Computing.
-- Machine Learning and AI applications.
-
-## 🤝 Let's Connect
-
-I am open to research collaborations, technical projects, international opportunities and technology partnerships.
-
-📧 **Email:** njiangayendemohamed@gmail.com
-
-🐙 **GitHub:** [njiangayendemohamed-design](https://github.com/njiangayendemohamed-design)
-
-📍 **Location:** Yaoundé, Cameroon
-
----
-
-# 🇫🇷 VERSION FRANÇAISE
 
 ## 👨‍💻 À propos de moi
 
-Je suis docteur en physique, spécialité énergie et systèmes électriques et électroniques, avec une expertise en électromagnétisme appliqué, ingénierie RF, conception d'antennes et métamatériaux.
+Je suis **docteur en physique**, spécialité Énergie et Systèmes électriques et électroniques, diplômé de l'Université de Yaoundé I au Cameroun.
 
-Je développe actuellement mes compétences en **Data Engineering, Python, SQL, Intelligence Artificielle et Machine Learning**, avec l'ambition de concevoir des solutions technologiques intelligentes, évolutives et adaptées aux besoins des entreprises.
+Mon parcours scientifique est principalement orienté vers l'**électromagnétisme appliqué**, la conception d'antennes RF, les métamatériaux, les surfaces sélectives en fréquence (FSS) et les systèmes de communication sans fil.
 
-Mon parcours scientifique et technique me permet de faire le lien entre recherche fondamentale, ingénierie et innovation numérique.
+En parallèle de mes activités de recherche, je développe des compétences en **Data Engineering, Intelligence Artificielle et Machine Learning**.
 
-## 💡 Mes domaines d'intérêt
+Mon objectif est de faire converger mes connaissances en physique et en ingénierie avec les technologies de la donnée et de l'intelligence artificielle afin de concevoir des solutions innovantes dans les domaines de l'énergie, des télécommunications, de la santé et de l'industrie.
 
-- **Data Engineering :** traitement des données, bases de données, pipelines ETL et automatisation.
-- **Intelligence Artificielle :** Machine Learning, modélisation prédictive et optimisation intelligente.
-- **Électromagnétisme appliqué :** antennes RF, métamatériaux et surfaces sélectives en fréquence.
-- **Énergie et télécommunications :** réseaux électriques intelligents, récupération d'énergie RF et communications sans fil.
-- **Entrepreneuriat technologique :** plateformes SaaS, solutions Cloud et automatisation des processus métiers.
-
-## 🛠️ Environnement technique
-
-**Compétences scientifiques :** CST Microwave Studio, ANSYS HFSS, ADS, MATLAB.
-
-**Environnement de développement et apprentissage :** Python, SQL, SQLite, Git, GitHub et VS Code.
-
-**En cours d'apprentissage :** PostgreSQL, ETL, Data Engineering avancé, Machine Learning, Docker et technologies Cloud.
-
-## 🚀 Mes projets prioritaires
-
-- **MetricFlow :** plateforme SaaS d'analyse, d'automatisation et d'observabilité des données.
-- **NEXADATA AI :** initiative technologique spécialisée dans l'ingénierie des données et les solutions d'intelligence artificielle.
-- **Smart Grid Data Platform :** exploitation intelligente des données de consommation électrique.
-- **Antenna Performance Predictor :** prédiction des performances d'antennes par Machine Learning.
-- **MIMO Antenna Optimizer :** optimisation intelligente des systèmes d'antennes MIMO.
-
-Ces projets constituent mon portefeuille de développement progressif.
-
-## 🔬 Recherche scientifique
-
-Mes travaux portent principalement sur les antennes implantables, les systèmes WBAN, les métamatériaux, les surfaces sélectives en fréquence et la récupération d'énergie RF.
-
-J'ai contribué à plusieurs publications scientifiques internationales dans ces domaines.
-
-## 🎯 Ma vision
-
-Construire une expertise à l'intersection de la science, de l'ingénierie des données et de l'intelligence artificielle afin de développer des solutions innovantes pour les secteurs de l'énergie, des télécommunications, de la santé et de l'industrie.
-
-**Science × Data × AI = Innovation.**
+Je m'intéresse particulièrement à la collecte, au traitement et à la transformation des données, à la conception de pipelines de données fiables ainsi qu'à l'exploitation des algorithmes d'intelligence artificielle pour résoudre des problèmes complexes d'ingénierie.
 
 ---
 
-⭐ *Building intelligent solutions at the intersection of Science, Data and AI.*
+## 🎓 Formation académique
 
+**Doctorat en physique – Énergie et Systèmes électriques et électroniques**  
+Université de Yaoundé I, Cameroun.
+
+**Spécialisation :** Électromagnétisme appliqué et ingénierie RF.
+
+**Sujet de thèse :** Conception d'antennes microrubans implantables ultra-large bande, à polarisation circulaire et à fort gain, pour des applications médicales.
+
+---
+
+## 🔬 Recherche scientifique et expertise technique
+
+Mes activités de recherche portent notamment sur :
+
+- La conception et l'optimisation des antennes RF et micro-ondes.
+- Les antennes implantables pour les applications biomédicales.
+- Les antennes ultra-large bande (UWB).
+- La polarisation circulaire et l'amélioration du gain des antennes.
+- Les métamatériaux et les surfaces sélectives en fréquence (FSS).
+- Les réseaux corporels sans fil (WBAN).
+- La récupération d'énergie radiofréquence (RF Energy Harvesting).
+- La modélisation et l'optimisation électromagnétiques.
+- Les systèmes d'antennes reconfigurables.
+
+### Outils de simulation et de calcul scientifique
+
+- CST Microwave Studio
+- Ansys HFSS
+- Keysight ADS
+- MATLAB
+- Python
+
+---
+
+## 📚 Publications scientifiques
+
+### Articles dans des revues scientifiques
+
+**1.** *Implanted Rhombus Ring Partial Inset-Fed Circularly Polarized Microstrip Monopole Antenna for WBAN Applications.*  
+International Journal of RF and Microwave Computer-Aided Engineering, 2024.
+
+**2.** *Dual-band dual-truncated R-slot loaded monopole patch antenna using a single-layer bandstop FSS reflector for gain enhancement.*  
+Engineering Research Express, 2024.
+
+**3.** *Triple-Band Circular Ring Monopole Antenna for RF Power Harvesting Applications.*  
+Advanced Electromagnetics, 2025.
+
+**4.** *Slots Loaded UWB Dual Half-Disc Printed Monopole Patch Antenna with Parasitic H-shaped DGS for Biomedical and RF Power Harvesting Applications.*  
+IETE Journal of Research, 2025.
+
+**5.** *Dual-Band UWB O-/I-Shaped Slotted Annular Ring Monopole Antenna for Wireless Applications.*  
+Journal of Electrical and Computer Engineering, vol. 2026, Article ID 9167798, 15 pages, 2026.  
+[Consulter l'article](https://doi.org/10.1155/jece/9167798).
+
+### Communication dans une conférence internationale
+
+**6.** *On-body FSS Reflector Rhombus-ring Monopole Microstrip Antenna for Radiation Characteristics Improvement.*  
+International Conference on Electrical, Computer and Energy Technologies (ICECET 2025).  
+[Consulter la publication](https://doi.org/10.1109/icecet63943.2025.11472445).
+
+---
+
+## 💻 Parcours en Data Engineering
+
+Je construis progressivement mon expertise en ingénierie des données à travers une formation pratique organisée autour de 19 projets.
+
+Mon apprentissage porte notamment sur :
+
+- La programmation Python appliquée au traitement des données.
+- Le langage SQL et les bases de données relationnelles.
+- La collecte de données à travers les API.
+- Le Web Scraping.
+- La conception de pipelines ETL et ELT.
+- La transformation et le nettoyage des données.
+- La modélisation et les entrepôts de données.
+- La qualité et la gouvernance des données.
+- L'automatisation des traitements.
+- L'intégration de l'intelligence artificielle dans les systèmes de données.
+
+### Technologies et outils
+
+| Domaine | Technologies et outils |
+|---|---|
+| Programmation | Python |
+| Bases de données | SQL, SQLite |
+| Traitement des données | Pandas |
+| Environnement de développement | VS Code, Spyder |
+| Gestion de versions | Git, GitHub |
+| Calcul scientifique | MATLAB |
+
+*Cette boîte à outils évolue au fur et à mesure de ma formation et de la réalisation de mes projets.*
+
+---
+
+## 🚀 Portfolio Data Engineering – 19 projets
+
+Ces 19 projets constituent le parcours pratique de ma formation en Data Engineering. Ils me permettent de développer progressivement des compétences techniques et de construire un portfolio professionnel.
+
+| N° | Projet | État d'avancement |
+|---|---|---|
+| 01 | Python – Système de gestion d'une bibliothèque personnelle | Publié |
+| 02 | SQL – L'aventure SQL | En cours |
+| 03 | Collecte de données via API et stockage SQL | À réaliser |
+| 04 | Web Scraping et stockage de données | À réaliser |
+| 05 | Pipeline ETL pour l'analyse des ventes | À réaliser |
+| 06 | Pipeline ETL pour les données financières | À réaliser |
+| 07 | Analyse des performances au cricket | À réaliser |
+| 08 | Tableau de bord d'analyse des données Uber | À réaliser |
+| 09 | Analyse des recommandations de produits Amazon | À réaliser |
+| 10 | Analyse des tweets en temps réel | À réaliser |
+| 11 | Pipeline de données Reddit | À réaliser |
+| 12 | Surveillance IoT en temps réel | À réaliser |
+| 13 | Tableau de bord des prix des cryptomonnaies | À réaliser |
+| 14 | Entrepôt de données pour le commerce électronique | À réaliser |
+| 15 | Entrepôt de données météorologiques | À réaliser |
+| 16 | Contrôle de la qualité des données d'inventaire | À réaliser |
+| 17 | Contrôle de la qualité des données de santé | À réaliser |
+| 18 | Analyse des tendances musicales Spotify | À réaliser |
+| 19 | Prévisions météorologiques | À réaliser |
+
+### Projet 01 – Système de gestion d'une bibliothèque personnelle
+
+<badge color="success">Publié sur GitHub</badge>
+
+Application développée en Python permettant de gérer une bibliothèque personnelle.
+
+Fonctionnalités et notions mises en œuvre :
+
+- Programmation orientée objet.
+- Gestion des livres et des identifiants uniques.
+- Ajout, recherche, modification et suppression de livres.
+- Sauvegarde et persistance des données au format JSON.
+- Tests automatisés.
+
+**Dépôt GitHub :** [Consulter le projet](https://github.com/njiangayendemohamed-design/bibliotheque-personnelle).
+
+*Les autres projets seront publiés progressivement au fur et à mesure de leur réalisation.*
+
+---
+
+## 🤖 Intelligence Artificielle et Machine Learning
+
+Je m'intéresse à l'utilisation de l'intelligence artificielle et du Machine Learning pour résoudre des problématiques scientifiques, techniques et industrielles.
+
+Mes principaux centres d'intérêt sont :
+
+- Le Machine Learning appliqué aux problèmes d'ingénierie.
+- La modélisation prédictive et l'optimisation.
+- Le traitement intelligent des données.
+- L'analyse des systèmes électromagnétiques par des approches basées sur les données.
+- La prédiction des performances des antennes.
+- Les applications de l'IA dans l'énergie et les télécommunications.
+
+Mon ambition est de développer une expertise complémentaire en Data Engineering et en Intelligence Artificielle afin de concevoir des systèmes intelligents et évolutifs.
+
+---
+
+## 🌍 Domaines d'intérêt et d'innovation
+
+**Énergie**
+- Récupération d'énergie RF.
+- Réseaux électriques intelligents.
+- Surveillance et analyse des systèmes énergétiques.
+
+**Santé**
+- Antennes biomédicales et implantables.
+- Surveillance médicale sans fil.
+- Systèmes de santé connectés.
+
+**Télécommunications**
+- Systèmes RF et micro-ondes.
+- Communications sans fil.
+- Optimisation des antennes et des systèmes de communication.
+
+**Industrie**
+- Surveillance industrielle basée sur les données.
+- Maintenance prédictive.
+- Automatisation des processus.
+
+**Intelligence artificielle**
+- Machine Learning appliqué à l'ingénierie.
+- Modélisation et prédiction.
+- Exploitation intelligente des données.
+
+---
+
+## 🚧 Initiatives entrepreneuriales
+
+### NEXADATA AI
+
+Initiative entrepreneuriale orientée vers l'ingénierie des données, l'intelligence artificielle, le développement logiciel et les technologies Cloud.
+
+### MetricFlow
+
+Projet de plateforme SaaS consacré à l'automatisation, à la gestion et à l'observabilité des données.
+
+*Ces deux initiatives sont actuellement en phase de développement et de réflexion.*
+
+---
+
+## 🎯 Vision et ambitions
+
+Mon ambition est de construire un profil interdisciplinaire solide à l'intersection de :
+
+**Physique + Génie électrique + Data Engineering + Intelligence Artificielle.**
+
+Je souhaite mobiliser cette complémentarité pour contribuer à la recherche scientifique, développer des solutions technologiques innovantes et participer à la transformation numérique en Afrique et à l'international.
+
+Je suis ouvert aux collaborations scientifiques, aux opportunités de recherche et aux projets dans les domaines du Data Engineering, de l'Intelligence Artificielle, de l'ingénierie RF et de l'électromagnétisme appliqué.
+
+---
+
+## 📫 Contact
+
+- **Email :** njiangayendemohamed@gmail.com
+- **GitHub :** [njiangayendemohamed-design](https://github.com/njiangayendemohamed-design)
+
+---
+
+*« Combiner les connaissances scientifiques, les principes de l'ingénierie et l'intelligence des données pour concevoir les technologies de demain. »*
