@@ -120,8 +120,7 @@ Mon apprentissage porte notamment sur :
 
 Ces 19 projets constituent le parcours pratique de ma formation en Data Engineering. Ils me permettent de développer progressivement des compétences techniques et de construire un portfolio professionnel.
 
-| N° | Projet | État d'avancement |
-|---|---|---|
+
 ### 1. Fondamentaux et bases de données
 
 | N° | Projet | État |
