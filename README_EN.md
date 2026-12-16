@@ -143,3 +143,106 @@ These 19 projects form the practical foundation of my Data Engineering learning 
 | 19 | Weather Forecasting | Planned |
 
 ### Project 01 – Personal Library Management System
+
+**Status:** Published on GitHub
+
+A Python-based application designed to manage a personal library.
+
+Implemented features and concepts:
+
+- Object-oriented programming.
+- Book management and unique identifiers.
+- Adding, searching, modifying and deleting books.
+- JSON-based data persistence.
+- Automated testing.
+
+**GitHub Repository:** [View the project](https://github.com/njiangayendemohamed-design/bibliotheque-personnelle).
+
+*The remaining projects will be published progressively as they are completed.*
+
+---
+
+## 🤖 Artificial Intelligence and Machine Learning
+
+I am interested in applying Artificial Intelligence and Machine Learning to scientific, technical, and industrial challenges.
+
+My main areas of interest include:
+
+- Machine Learning for engineering applications.
+- Predictive modeling and optimization.
+- Intelligent data processing.
+- Data-driven analysis of electromagnetic systems.
+- Antenna performance prediction.
+- AI applications in energy and telecommunications.
+
+My long-term objective is to develop complementary expertise in Data Engineering and AI to build intelligent and scalable systems.
+
+---
+
+## 🌍 Areas of Interest and Innovation
+
+**Energy**
+- RF energy harvesting.
+- Smart electrical grids.
+- Energy system monitoring and analytics.
+
+**Healthcare**
+- Biomedical and implantable antennas.
+- Wireless medical monitoring.
+- Connected healthcare systems.
+
+**Telecommunications**
+- RF and microwave systems.
+- Wireless communications.
+- Antenna and communication system optimization.
+
+**Industry**
+- Data-driven industrial monitoring.
+- Predictive maintenance.
+- Process automation.
+
+**Artificial Intelligence**
+- Machine Learning for engineering.
+- Predictive modeling.
+- Intelligent data exploitation.
+
+---
+
+## 🚧 Entrepreneurial Initiatives
+
+### NEXADATA AI
+
+An entrepreneurial initiative focused on Data Engineering, Artificial Intelligence, software development, and Cloud technologies.
+
+### MetricFlow
+
+A SaaS project focused on data automation, data management, and data observability.
+
+*Both initiatives are currently under development and exploration.*
+
+---
+
+## 🎯 Vision and Ambitions
+
+My ambition is to build a strong interdisciplinary profile at the intersection of:
+
+**Physics + Electrical Engineering + Data Engineering + Artificial Intelligence.**
+
+I aim to leverage this combination of expertise to contribute to scientific research, develop innovative technological solutions, and support digital transformation in Africa and internationally.
+
+I am open to scientific collaborations, research opportunities, and projects involving Data Engineering, Artificial Intelligence, RF Engineering, and Applied Electromagnetics.
+
+---
+
+## 📫 Contact
+
+- **Email:** njiangayendemohamed@gmail.com
+- **GitHub:** [njiangayendemohamed-design](https://github.com/njiangayendemohamed-design)
+
+---
+
+*"Combining scientific knowledge, engineering principles and data intelligence to build the technologies of tomorrow."*
+
+---
+
+[🇫🇷 Read the French version](README.md)
