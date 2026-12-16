@@ -3,6 +3,19 @@
 
 **À la croisée de la physique, de l'ingénierie des données et de l'intelligence artificielle pour concevoir des solutions technologiques innovantes.**
 
+**Technologies et outils**
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?logo=mathworks&logoColor=white)
+![CST](https://img.shields.io/badge/CST-Electromagnetic%20Simulation-blue)
+![HFSS](https://img.shields.io/badge/Ansys-HFSS-orange)
+![ADS](https://img.shields.io/badge/Keysight-ADS-red)
+
 [![GitHub](https://img.shields.io/badge/GitHub-Mon%20profil-black?logo=github)](https://github.com/njiangayendemohamed-design)
 
 ---
