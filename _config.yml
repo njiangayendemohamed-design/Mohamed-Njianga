@@ -1,6 +1,13 @@
-title: "Nohamed NJIANGA YENDE"
-logo: img/p_DSC0348.jpg
-description: "Portfolio Data engineer-IA"
-show_downloads: true
-theme: Jekyll-theme-minimal
-lang: en, fr
+
+title: "Mohamed NJIANGA YENDE"
+
+logo: /img/p_DSC0348.jpg
+
+description: "Docteur en physique | Data Engineering | Intelligence Artificielle"
+
+show_downloads: false
+
+theme: jekyll-theme-minimal
+
+lang: fr
+
