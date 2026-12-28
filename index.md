@@ -36,6 +36,7 @@ Machine Learning, modélisation prédictive et applications de l'IA aux problèm
 - [My profile – English version](README_EN.md)
 - [Mes projets sur GitHub](https://github.com/njiangayendemohamed-design)
 - [Mon projet Data Engineering – Bibliothèque personnelle](https://github.com/njiangayendemohamed-design/bibliotheque-personnelle)
+- [Mon projet Data Engineering – Gestion et Analyse d'une Bibliothèque (MySQL)](https://github.com/njiangayendemohamed-design/gestion-analyse-bibliotheque-mysql)
 
 ---
 
