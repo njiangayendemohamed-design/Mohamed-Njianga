@@ -37,7 +37,7 @@ Machine Learning, modélisation prédictive et applications de l'IA aux problèm
 - [Mes projets sur GitHub](https://github.com/njiangayendemohamed-design)
 - [Mon projet Data Engineering – Bibliothèque personnelle](https://github.com/njiangayendemohamed-design/bibliotheque-personnelle)
 - [Mon projet Data Engineering – Gestion et Analyse d'une Bibliothèque (MySQL)](https://github.com/njiangayendemohamed-design/gestion-analyse-bibliotheque-mysql)
-- [Projet Data Engineering – Pipeline ETL météo pour une agence de tourisme (Python, API OpenWeatherMap, SQLite)](https://github.com/njiangayendemohamed-design/NYM/tree/main/Projet/projet3-api-sql-meteo)
+- [Projet Data Engineering – Pipeline ETL météo pour une agence de tourisme (Python, API OpenWeatherMap, SQLite)](https://github.com/njiangayendemohamed-design/projet3-pipeline-etl-meteo)
 
 ---
 
